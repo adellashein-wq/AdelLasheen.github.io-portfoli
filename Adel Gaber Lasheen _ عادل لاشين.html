@@ -1,0 +1,282 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Adel Gaber Lasheen | عادل لاشين</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600&family=Readex+Pro:wght@400;600;700&display=swap">
+<style>
+/* Layout: sticky bar, split hero (intro + project-plan visual), then plain sections that read like a project file. */
+:root {
+  --bg: #f2f4f1;
+  --surface: #ffffff;
+  --fg: #13232b;
+  --muted: #55666e;
+  --line: #d5dcd8;
+  --accent: #0b7a64;
+  --accent-ink: #ffffff;
+  --accent-soft: #dcefe9;
+  --amber: #b86e00;
+  --amber-soft: #f7e6c8;
+  --font-display: "Readex Pro", "IBM Plex Sans Arabic", system-ui, sans-serif;
+  --font-body: "IBM Plex Sans Arabic", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --grid: rgba(19,35,43,.05);
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #0f1a1f; --surface: #16252c; --fg: #e6eeeb; --muted: #9bb0aa; --line: #27383f;
+    --accent: #3fc3a4; --accent-ink: #072a22; --accent-soft: #14352f; --amber: #e8a640; --amber-soft: #3a2d12;
+    --grid: rgba(230,238,235,.05); color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #0f1a1f; --surface: #16252c; --fg: #e6eeeb; --muted: #9bb0aa; --line: #27383f;
+  --accent: #3fc3a4; --accent-ink: #072a22; --accent-soft: #14352f; --amber: #e8a640; --amber-soft: #3a2d12;
+  --grid: rgba(230,238,235,.05); color-scheme: dark;
+}
+* { box-sizing: border-box; }
+body {
+  background: var(--bg); color: var(--fg); font-family: var(--font-body); font-size: 16px; line-height: 1.7;
+  padding-inline: 0;
+  background-image: linear-gradient(var(--grid) 1px, transparent 1px), linear-gradient(90deg, var(--grid) 1px, transparent 1px);
+  background-size: 32px 32px;
+}
+.wrap { max-width: 1040px; margin-inline: auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+h1, h2, h3 { font-family: var(--font-display); line-height: 1.25; text-wrap: balance; margin: 0; }
+p { margin: 0; }
+a { color: var(--accent); }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.notice { background: var(--amber-soft); color: var(--fg); border-block-end: 1px solid var(--amber); font-size: 14px; }
+.notice .wrap { padding-block: 8px; }
+
+header.bar { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 5; background: var(--bg); border-block-end: 1px solid var(--line); }
+body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 10; background: var(--bg); }
+.bar .wrap { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding-block: 10px; }
+.mark { font-family: var(--font-display); font-weight: 700; letter-spacing: .02em; }
+nav { display: flex; gap: 18px; align-items: center; flex-wrap: wrap; min-width: 0; }
+nav a { color: var(--muted); text-decoration: none; font-size: 14px; }
+nav a:hover { color: var(--fg); }
+.lang { font: inherit; font-size: 14px; border: 1px solid var(--line); background: var(--surface); color: var(--fg); padding: 4px 12px; border-radius: 6px; cursor: pointer; }
+.lang:hover { border-color: var(--accent); }
+
+.hero { padding-block: 48px 40px; }
+.hero .wrap { display: grid; grid-template-columns: 1.1fr 1fr; gap: 40px; align-items: center; }
+.hero > .wrap > * { min-width: 0; }
+.eyebrow { font-size: 13px; letter-spacing: .08em; text-transform: uppercase; color: var(--accent); font-weight: 600; }
+.hero h1 { font-size: clamp(2rem, 5vw, 3.2rem); margin-block: 8px 6px; }
+.hero .role { font-family: var(--font-display); font-size: 1.15rem; color: var(--muted); margin-block-end: 16px; }
+.hero .lede { max-width: 56ch; }
+.cta { display: flex; gap: 12px; margin-block-start: 24px; flex-wrap: wrap; }
+.btn { display: inline-block; padding: 10px 20px; border-radius: 6px; text-decoration: none; font-weight: 600; font-size: 15px; }
+.btn.primary { background: var(--accent); color: var(--accent-ink); }
+.btn.ghost { border: 1px solid var(--line); color: var(--fg); background: var(--surface); }
+
+/* project-plan visual */
+.plan { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 16px; }
+.plan-head { display: flex; justify-content: space-between; font-size: 12px; color: var(--muted); margin-block-end: 12px; gap: 8px; }
+.plan-row { display: grid; grid-template-columns: 76px 1fr; align-items: center; gap: 10px; padding-block: 7px; border-block-start: 1px dashed var(--line); font-size: 13px; }
+.plan-track { height: 14px; position: relative; background: repeating-linear-gradient(90deg, transparent 0 calc(25% - 1px), var(--line) calc(25% - 1px) 25%); border-radius: 3px; }
+.plan-bar { position: absolute; inset-block: 2px; border-radius: 3px; background: var(--accent); inset-inline-start: calc(var(--s) * 1%); width: calc(var(--w) * 1%); }
+.plan-bar.late { background: var(--amber); }
+.plan-foot { display: flex; gap: 14px; flex-wrap: wrap; margin-block-start: 12px; font-size: 12px; color: var(--muted); }
+.dot { display: inline-block; width: 9px; height: 9px; border-radius: 50%; margin-inline-end: 5px; background: var(--accent); }
+.dot.amber { background: var(--amber); }
+
+.metrics { border-block: 1px solid var(--line); background: var(--surface); }
+.metrics .wrap { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; padding-block: 18px; }
+.metric b { display: block; font-family: var(--font-display); font-size: 1.5rem; font-variant-numeric: tabular-nums; }
+.metric span { color: var(--muted); font-size: 13px; }
+
+section.block { padding-block: 44px 8px; }
+.block h2 { font-size: 1.5rem; margin-block-end: 20px; display: flex; align-items: center; gap: 12px; }
+.block h2::after { content: ""; flex: 1; height: 1px; background: var(--line); }
+
+.projects { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
+.proj { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 18px; display: flex; flex-direction: column; gap: 10px; min-width: 0; }
+.proj h3 { font-size: 1.05rem; }
+.chip { align-self: flex-start; font-size: 12px; font-weight: 600; padding: 2px 10px; border-radius: 99px; background: var(--accent-soft); color: var(--accent); }
+.facts { display: grid; grid-template-columns: auto 1fr; gap: 2px 12px; font-size: 13.5px; margin: 0; }
+.facts dt { color: var(--muted); }
+.facts dd { margin: 0; }
+.proj .result { font-size: 14.5px; border-block-start: 1px solid var(--line); padding-block-start: 10px; }
+
+.timeline { display: grid; gap: 0; }
+.job { display: grid; grid-template-columns: 170px 1fr; gap: 24px; padding-block: 16px; border-block-start: 1px solid var(--line); }
+.job > * { min-width: 0; }
+.job .when { color: var(--muted); font-size: 14px; font-variant-numeric: tabular-nums; }
+.job h3 { font-size: 1.05rem; }
+.job .org { color: var(--muted); margin-block-end: 6px; }
+.job ul { margin: 0; padding-inline-start: 1.2em; }
+
+.cols { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+.col { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 18px; min-width: 0; }
+.col h3 { font-size: .95rem; color: var(--muted); font-weight: 600; margin-block-end: 10px; }
+.tags { display: flex; gap: 8px; flex-wrap: wrap; }
+.tag { border: 1px solid var(--line); border-radius: 6px; padding: 2px 10px; font-size: 14px; background: var(--bg); }
+
+.contact { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 24px; display: grid; gap: 14px; }
+.contact .row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+.contact .k { color: var(--muted); min-width: 90px; }
+.contact .v { user-select: all; direction: ltr; unicode-bidi: plaintext; }
+.copy { font: inherit; font-size: 13px; border: 1px solid var(--line); background: var(--bg); color: var(--fg); border-radius: 6px; padding: 2px 10px; cursor: pointer; }
+footer { padding-block: 32px 40px; color: var(--muted); font-size: 13px; }
+
+@media (max-width: 820px) {
+  .hero .wrap { grid-template-columns: 1fr; }
+  .projects, .cols { grid-template-columns: 1fr; }
+  .metrics .wrap { grid-template-columns: repeat(2, 1fr); }
+  .job { grid-template-columns: 1fr; gap: 2px; }
+}
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; } }
+</style>
+
+<header class="bar"><div class="wrap">
+  <span class="mark" id="mark"></span>
+  <nav id="nav"></nav>
+  <button class="lang" id="lang" type="button" aria-label="Language / اللغة"></button>
+</div></header>
+
+<main id="app"></main>
+<footer><div class="wrap" id="foot"></div></footer>
+
+<script>
+var D = {
+  ar: {
+    dir: "rtl", lang: "ar", toggle: "English",
+    mark: "عادل جابر لاشين",
+    nav: [["projects","المشاريع"],["experience","الخبرة"],["skills","المهارات"],["contact","التواصل"]],
+    eyebrow: "إدارة مشاريع تقنية المعلومات والتحول الرقمي",
+    name: "عادل جابر محمد لاشين",
+    role: "مدير مشاريع IT وتحول رقمي · 17 سنة خبرة",
+    lede: "أقود مشاريع تقنية المعلومات والتحول الرقمي من التخطيط حتى التسليم، وأدير الفرق والموردين والميزانيات. أشرفت على تطوير مجموعة مدارس دولية في مصر، وعلى إدارة تطوير مصانع وشركات متوسطة في مصر والسعودية، وقدت ترحيل مجموعة كاملة إلى Oracle E-Business Suite. أبحث الآن عن دور في إدارة المشاريع التقنية أو التحول الرقمي.",
+    cta1: "تواصل معي", cta2: "شاهد المشاريع",
+    planTitle: "مسيرتي على خط زمني", planWeeks: ["2008 – 2026"],
+    phases: [["Future Tech",0,10.6,0],["NIS Group",10.6,27.3,0],["Insert Tech",37.9,16.1,0],["Multitrade",54,24.1,0],["AICCP",78.7,11.2,1],["OMRAN",90.2,9.8,1]],
+    legend: ["مصر","السعودية"],
+    metrics: [["17","سنة خبرة"],["4","إدارات IT بنيتها من الصفر"],["3,500+","مستخدم متزامن على شبكة واحدة بلا انقطاع"],["3 + 2","مصانع وشركات قدت IT لها كمجموعة"]],
+    projTitle: "المشاريع",
+    projects: [
+      {t:"ترحيل مجموعة كاملة إلى Oracle E-Business Suite",s:"مدير المشروع",f:[["الجهة","MULTITRADEGRP، مصر"],["دوري","مدير المشروع والمنسق"],["الفترة","مارس 2018 – مايو 2022"],["النطاق","3 مصانع وشركتان، فريق من 4 مهندسين"]],r:"النتيجة: نقل عمليات المجموعة من أنظمة قديمة إلى Oracle EBS، مع تقارير أداء وميزانية رُفعت للإدارة التنفيذية."},
+      {t:"تقييم وتطبيق Odoo ERP",s:"قيادة التنفيذ",f:[["الجهة","OMRAN TECH، السعودية"],["دوري","مدير قسم الدعم الفني والتطوير الرقمي"],["الفترة","يوليو 2024 – مارس 2026"],["النطاق","التقييم والتخصيص والتطبيق عبر الإدارات"]],r:"النتيجة: أتمتة العمليات التشغيلية بين الإدارات ونقل أنظمة قديمة إلى بيئات سحابية/هجينة آمنة."},
+      {t:"بناء إدارات IT من الصفر",s:"بناء من الصفر",f:[["الجهة","OMRAN TECH، السعودية"],["دوري","تخطيط وبناء وتشغيل"],["الفترة","يوليو 2024 – مارس 2026"],["النطاق","4 مؤسسات، أكثر من 50 مستخدمًا لكل منها"]],r:"النتيجة: شبكات وخوادم وتشغيل يومي لأكثر من 200 مستخدم، مع اتفاقيات مستوى خدمة حسّنت زمن حل الأعطال."},
+      {t:"التحول الرقمي لمجموعة مدارس دولية",s:"عضو فريق التحول",f:[["الجهة","NIS Group (Nermeen Ismail Language School Group)، مصر"],["دوري","مشرف بنية تحتية وشبكات، وعضو رئيسي في فريق التحول الرقمي"],["الفترة","أغسطس 2010 – مايو 2015"],["النطاق","شبكة بأكثر من 3,500 مستخدم متزامن"]],r:"النتيجة: نقل أنظمة التعليم التقليدية إلى منصات التعلم الإلكتروني والبيئات الذكية، دون انقطاع في الشبكة."}
+    ],
+    expTitle: "الخبرة العملية",
+    jobs: [
+      {w:"يوليو 2024 – مارس 2026",t:"مدير قسم الدعم الفني والتطوير الرقمي",o:"OMRAN TECH، السعودية",b:["بنيت إدارات IT من الصفر لأربع مؤسسات وشركات استشارات هندسية، بأكثر من 200 مستخدم إجمالًا.","قدت تقييم Odoo ERP وتخصيصه وتطبيقه لأتمتة العمليات بين الإدارات.","نقلت أنظمة قديمة إلى بيئات سحابية/هجينة، ووضعت اتفاقيات مستوى خدمة حسّنت زمن حل الأعطال."]},
+      {w:"يوليو 2022 – يونيو 2024",t:"مدير نظم ومعلومات",o:"AICCP، السعودية (الشركة المتقدمة للصناعات الطينية)",b:["أدرت شبكات المصنع والبنية التحتية بجاهزية 24/7.","أشرفت على Microsoft Dynamics ERP وأعددت تقارير تحليلية للإدارة العليا.","وضعت أطر وسياسات حوكمة IT لتقليل المخاطر الأمنية."]},
+      {w:"مارس 2018 – مايو 2022",t:"مدير IT للمجموعة",o:"MULTITRADEGRP، مصر",b:["قدت IT لثلاثة مصانع وشركتين بفريق من 4 مهندسين.","كنت مدير المشروع والمنسق لترحيل المجموعة إلى Oracle E-Business Suite.","أدرت الموردين ومزودي الإنترنت والعقود، ورفعت تقارير الأداء والميزانية للإدارة التنفيذية."]},
+      {w:"مايو 2015 – مارس 2018",t:"مؤسس ومالك شركة خدمات IT",o:"Insert Technology، مصر",b:["أسست وأدرت شركة خدمات IT: العملاء والمشاريع والتسليم من البداية للنهاية.","صممت شبكات أعمال وجهزت إدارات IT كاملة للعملاء."]},
+      {w:"أغسطس 2010 – مايو 2015",t:"مشرف بنية تحتية وشبكات",o:"NIS Group، مصر",b:["عضو رئيسي في فريق التحول الرقمي لنقل أنظمة التعليم إلى منصات التعلم الإلكتروني.","أدرت شبكة بأكثر من 3,500 مستخدم متزامن دون انقطاع."]},
+      {w:"أكتوبر 2008 – أغسطس 2010",t:"دعم فني ومسؤول شبكات",o:"Future Tech International School، القاهرة",b:["المسؤول الوحيد عن تقنية المعلومات في المدرسة: الشبكة والمعامل وصيانة الأجهزة."]}
+    ],
+    skillsTitle: "المهارات والشهادات",
+    cols: [
+      ["إدارة المشاريع والحوكمة",["تخطيط وتنسيق المشاريع","إدارة الموردين والعقود","ميزانيات IT","تقارير للإدارة التنفيذية","اتفاقيات مستوى الخدمة","حوكمة IT وإدارة المخاطر"]],
+      ["الأنظمة والبنية التحتية",["Oracle E-Business Suite","Odoo ERP","Microsoft Dynamics","Microsoft 365","Active Directory / Exchange","VMware / Hyper-V","Veeam"]],
+      ["الشهادات والتعليم",["Microsoft: MCITP · MCSA 2012 · MCSE 2012","Oracle EBS R12.x SCM & Manufacturing (دورة)","Oracle SQL (10g) و PL/SQL","Cisco CCNA · VMware vSphere · CompTIA A+","بكالوريوس نظم المعلومات الإدارية"]]
+    ],
+    langsTitle: "اللغات: العربية (لغة أم) · English (متوسط إلى جيد)",
+    contactTitle: "التواصل",
+    contact: [["البريد","Adel.lashein@gmail.com"],["الهاتف","(+20) 1012200297"],["لينكدإن","linkedin.com/in/adel-lashein-77aa5b142"]],
+    copy: "نسخ", copied: "تم النسخ",
+    foot: "عادل جابر محمد لاشين · القاهرة، مصر"
+  },
+  en: {
+    dir: "ltr", lang: "en", toggle: "عربي",
+    mark: "Adel Gaber Lasheen",
+    nav: [["projects","Projects"],["experience","Experience"],["skills","Skills"],["contact","Contact"]],
+    eyebrow: "IT Project Management & Digital Transformation",
+    name: "Adel Gaber Lasheen",
+    role: "IT Project & Digital Transformation Manager · 17 years",
+    lede: "I lead IT and digital transformation projects from planning to handover, managing teams, vendors and budgets. I supervised the development of an international school group in Egypt, managed the development of mid-sized factories and companies in Egypt and Saudi Arabia, and led a full group migration to Oracle E-Business Suite. I am now looking for an IT project management or digital transformation role.",
+    cta1: "Get in touch", cta2: "See projects",
+    planTitle: "Career timeline", planWeeks: ["2008 – 2026"],
+    phases: [["Future Tech",0,10.6,0],["NIS Group",10.6,27.3,0],["Insert Tech",37.9,16.1,0],["Multitrade",54,24.1,0],["AICCP",78.7,11.2,1],["OMRAN",90.2,9.8,1]],
+    legend: ["Egypt","Saudi Arabia"],
+    metrics: [["17","years of experience"],["4","IT departments built from scratch"],["3,500+","concurrent users on one network, zero downtime"],["3 + 2","plants and companies led as one IT group"]],
+    projTitle: "Projects",
+    projects: [
+      {t:"Group migration to Oracle E-Business Suite",s:"Project Manager",f:[["Organization","MULTITRADEGRP, Egypt"],["Role","Project Manager and Coordinator"],["Period","Mar 2018 – May 2022"],["Scope","3 plants and 2 companies, team of 4 engineers"]],r:"Result: moved the group's operations from legacy systems to Oracle EBS, with performance and budget reports delivered to executive leadership."},
+      {t:"Odoo ERP evaluation and rollout",s:"Led delivery",f:[["Organization","OMRAN TECH, Saudi Arabia"],["Role","Head of Technical Support and Digital Development"],["Period","Jul 2024 – Mar 2026"],["Scope","Evaluation, customization and deployment across departments"]],r:"Result: automated business processes across departments and moved legacy systems to secure cloud/hybrid environments."},
+      {t:"IT departments built from scratch",s:"Built from zero",f:[["Organization","OMRAN TECH, Saudi Arabia"],["Role","Planning, build and operation"],["Period","Jul 2024 – Mar 2026"],["Scope","4 organizations, 50+ users each"]],r:"Result: networks, servers and daily operations for 200+ users, with SLAs that improved incident resolution times."},
+      {t:"Digital transformation of an international school group",s:"Task force member",f:[["Organization","NIS Group (Nermeen Ismail Language School Group), Egypt"],["Role","Infrastructure and Networks Supervisor, key member of the digital transformation task force"],["Period","Aug 2010 – May 2015"],["Scope","Network for 3,500+ concurrent users"]],r:"Result: moved traditional education systems to E-Learning platforms and smart environments with zero network downtime."}
+    ],
+    expTitle: "Experience",
+    jobs: [
+      {w:"Jul 2024 – Mar 2026",t:"IT Technical Support & Digital Development Department Manager",o:"OMRAN TECH, Saudi Arabia",b:["Built IT departments from scratch for 4 organizations and engineering consultancies, 200+ users in total.","Led the evaluation, customization and deployment of Odoo ERP to automate processes across departments.","Moved legacy systems to cloud/hybrid environments and set SLAs that improved incident resolution times."]},
+      {w:"Jul 2022 – Jun 2024",t:"IT Systems & Information Manager",o:"AICCP (Advanced Industrial Company for Clay Pipes), Saudi Arabia",b:["Managed factory networks and infrastructure with 24/7 availability.","Supervised the Microsoft Dynamics ERP and produced analytical reports for senior management.","Developed IT governance frameworks and policies to reduce security risk."]},
+      {w:"Mar 2018 – May 2022",t:"Group IT Manager",o:"MULTITRADEGRP, Egypt",b:["Led IT for 3 manufacturing plants and 2 companies with a team of 4 engineers.","Served as Project Manager and Coordinator for the group's migration to Oracle E-Business Suite.","Managed vendors, ISPs and contracts, and reported performance and budgets to executive leadership."]},
+      {w:"May 2015 – Mar 2018",t:"Founder & Owner, IT Services",o:"Insert Technology, Egypt",b:["Founded and ran an IT services company: clients, projects and delivery end to end.","Designed business networks and set up complete IT departments for clients."]},
+      {w:"Aug 2010 – May 2015",t:"IT Infrastructure & Networks Supervisor",o:"NIS Group, Egypt",b:["Key member of the digital transformation task force moving education systems to E-Learning platforms.","Managed a network of 3,500+ concurrent users with zero downtime."]},
+      {w:"Oct 2008 – Aug 2010",t:"IT Support & Network Administrator",o:"Future Tech International School, Cairo",b:["Sole IT professional for the school: network, labs and hardware maintenance."]}
+    ],
+    skillsTitle: "Skills and certifications",
+    cols: [
+      ["Project management and governance",["Project planning and coordination","Vendor and contract management","IT budgeting","Executive reporting","SLAs","IT governance and risk"]],
+      ["Systems and infrastructure",["Oracle E-Business Suite","Odoo ERP","Microsoft Dynamics","Microsoft 365","Active Directory / Exchange","VMware / Hyper-V","Veeam"]],
+      ["Certifications and education",["Microsoft: MCITP · MCSA 2012 · MCSE 2012","Oracle EBS R12.x SCM & Manufacturing (course)","Oracle SQL (10g) and PL/SQL","Cisco CCNA · VMware vSphere · CompTIA A+","BSc in Management Information Systems"]]
+    ],
+    langsTitle: "Languages: Arabic (native) · English (intermediate to good)",
+    contactTitle: "Contact",
+    contact: [["Email","Adel.lashein@gmail.com"],["Phone","(+20) 1012200297"],["LinkedIn","linkedin.com/in/adel-lashein-77aa5b142"]],
+    copy: "Copy", copied: "Copied",
+    foot: "Adel Gaber Lasheen · Cairo, Egypt"
+  }
+};
+
+var cur = "ar";
+try { var saved = localStorage.getItem("pf-lang"); if (saved === "en" || saved === "ar") cur = saved; } catch (e) {}
+
+function render() {
+  var d = D[cur], h = "";
+  document.documentElement.lang = d.lang; document.documentElement.dir = d.dir;
+  document.title = d.mark + " | " + d.eyebrow;
+  document.getElementById("mark").textContent = d.mark;
+  document.getElementById("lang").textContent = d.toggle;
+  document.getElementById("nav").innerHTML = d.nav.map(function (n) { return '<a href="#' + n[0] + '">' + n[1] + '</a>'; }).join("");
+  document.getElementById("foot").textContent = d.foot;
+
+  h += '<section class="hero"><div class="wrap"><div><div class="eyebrow">' + d.eyebrow + '</div><h1>' + d.name + '</h1><div class="role">' + d.role + '</div><p class="lede">' + d.lede + '</p>' +
+       '<div class="cta"><a class="btn primary" href="#contact">' + d.cta1 + '</a><a class="btn ghost" href="#projects">' + d.cta2 + '</a></div></div>';
+  h += '<div class="plan" aria-label="' + d.planTitle + '"><div class="plan-head"><span>' + d.planTitle + '</span><span>' + d.planWeeks.join(" · ") + '</span></div>';
+  d.phases.forEach(function (p) { h += '<div class="plan-row"><span>' + p[0] + '</span><div class="plan-track"><div class="plan-bar' + (p[3] ? " late" : "") + '" style="--s:' + p[1] + ';--w:' + p[2] + '"></div></div></div>'; });
+  h += '<div class="plan-foot"><span><i class="dot"></i>' + d.legend[0] + '</span><span><i class="dot amber"></i>' + d.legend[1] + '</span></div></div></div></section>';
+
+  h += '<div class="metrics"><div class="wrap">' + d.metrics.map(function (m) { return '<div class="metric"><b>' + m[0] + '</b><span>' + m[1] + '</span></div>'; }).join("") + '</div></div>';
+
+  h += '<section class="block" id="projects"><div class="wrap"><h2>' + d.projTitle + '</h2><div class="projects">' + d.projects.map(function (p) {
+    return '<article class="proj"><span class="chip">' + p.s + '</span><h3>' + p.t + '</h3><dl class="facts">' + p.f.map(function (f) { return '<dt>' + f[0] + '</dt><dd>' + f[1] + '</dd>'; }).join("") + '</dl><p class="result">' + p.r + '</p></article>';
+  }).join("") + '</div></div></section>';
+
+  h += '<section class="block" id="experience"><div class="wrap"><h2>' + d.expTitle + '</h2><div class="timeline">' + d.jobs.map(function (j) {
+    return '<div class="job"><div class="when">' + j.w + '</div><div><h3>' + j.t + '</h3><div class="org">' + j.o + '</div><ul>' + j.b.map(function (b) { return '<li>' + b + '</li>'; }).join("") + '</ul></div></div>';
+  }).join("") + '</div></div></section>';
+
+  h += '<section class="block" id="skills"><div class="wrap"><h2>' + d.skillsTitle + '</h2><div class="cols">' + d.cols.map(function (c) {
+    return '<div class="col"><h3>' + c[0] + '</h3><div class="tags">' + c[1].map(function (t) { return '<span class="tag">' + t + '</span>'; }).join("") + '</div></div>';
+  }).join("") + '</div><p style="margin-block-start:14px;color:var(--muted)">' + d.langsTitle + '</p></div></section>';
+
+  h += '<section class="block" id="contact"><div class="wrap"><h2>' + d.contactTitle + '</h2><div class="contact">' + d.contact.map(function (c, i) {
+    return '<div class="row"><span class="k">' + c[0] + '</span><span class="v">' + c[1] + '</span><button class="copy" type="button" data-i="' + i + '">' + d.copy + '</button></div>';
+  }).join("") + '</div></div></section>';
+
+  document.getElementById("app").innerHTML = h;
+}
+
+document.getElementById("lang").addEventListener("click", function () {
+  cur = cur === "ar" ? "en" : "ar";
+  try { localStorage.setItem("pf-lang", cur); } catch (e) {}
+  render();
+});
+document.getElementById("app").addEventListener("click", function (e) {
+  var b = e.target.closest(".copy"); if (!b) return;
+  var d = D[cur], v = b.parentNode.querySelector(".v");
+  function done() { b.textContent = d.copied; setTimeout(function () { b.textContent = d.copy; }, 1400); }
+  function fallback() { var r = document.createRange(); r.selectNodeContents(v); var s = window.getSelection(); s.removeAllRanges(); s.addRange(r); }
+  try { navigator.clipboard.writeText(v.textContent).then(done, fallback); } catch (err) { fallback(); }
+});
+render();
+</script>
+
+</body></html>
